@@ -23,7 +23,7 @@
 
 <!-- BOTÓN 1 -->
 <div align="center">
-  <a href="https://share.google/qHLrkNoJ4ZBHLYwAk">
+  <a href="https://share.google/9CmynDVykM9O8lSiE">
     <img src="https://img.shields.io/badge/DOWNLOAD-FF6D00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=FF6D00" alt="Download" />
   </a>
 </div>
@@ -145,7 +145,7 @@
 - Completa la instalación
 
 <div align="center">
-  <a href="https://share.google/qHLrkNoJ4ZBHLYwAk">
+  <a href="https://share.google/9CmynDVykM9O8lSiE">
     <img src="https://img.shields.io/badge/DOWNLOAD-FF6D00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=FF6D00" alt="Download" />
   </a>
 </div>
@@ -337,7 +337,7 @@ Sí, funciona en Windows, macOS y Linux.
 
 <!-- BOTÓN 3 -->
 <div align="center">
-  <a href="https://share.google/qHLrkNoJ4ZBHLYwAk">
+  <a href="https://share.google/9CmynDVykM9O8lSiE">
     <img src="https://img.shields.io/badge/DOWNLOAD-FF6D00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=FF6D00" alt="Download" />
   </a>
 </div>
